@@ -1,0 +1,2 @@
+D:/EnigmaNex Projects/Funfit-app/android/app/.cxx/Debug/i692t506/x86_64/CMakeFiles/edit_cache.dir
+D:/EnigmaNex Projects/Funfit-app/android/app/.cxx/Debug/i692t506/x86_64/CMakeFiles/rebuild_cache.dir
